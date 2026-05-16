@@ -1,0 +1,7 @@
+package com.yogesh.stack.impl;
+
+import java.util.Stack;
+
+public class StackImpl extends Stack {
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Abstract_class&apos; to &apos;tryout_5_Abstract_class&apos;" description="Rename resource &apos;Abstract_class&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Abstract_class" name="tryout_5_Abstract_class" stamp="1774681059824" updateReferences="true"/>
+</session>

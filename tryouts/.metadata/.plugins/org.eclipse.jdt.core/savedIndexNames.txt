@@ -1,0 +1,10 @@
+INDEX VERSION 1.134+C:\Users\Yogesh.bhalerav\Desktop\Mdindia\Java\tryouts\.metadata\.plugins\org.eclipse.jdt.core
+2687553368.index
+1865797976.index
+3535058446.index
+1408073984.index
+2397319193.index
+2501450682.index
+3035002890.index
+2622836299.index
+1631469365.index

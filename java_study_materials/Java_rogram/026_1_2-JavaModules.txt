@@ -1,0 +1,50 @@
+Create Java Project 026_1-JavaExportsModule
+
+Select Create module-info.java
+ name : com.ameya.provider
+
+Create a package com.ameya.provider.utils
+
+Create a class MessageProvider (MessageProvider.java)
+
+package com.ameya.provider.utils;
+
+public class MessageProvider {
+	public String getGreeting() {
+        return "Hello from the Module!";
+    }
+}
+
+Edit module-info.java as below
+
+module com.ameya.provider {
+	exports com.ameya.provider.utils;
+}
+
+Create Java Project 026_2-JavaRequiresModule
+Select Create module-info.java
+	name : com.ameya.consumer
+
+Edit module-info.java as below
+
+module com.ameya.consumer {
+	requires com.ameya.provider;
+}
+
+Add the 026_1-JavaExportsModule project to modulepath of current project
+
+create package com.ameya.consumer.test
+
+Create class MessageConsumer (MessageConsumer.java)
+
+package com.ameya.consumer.test;
+
+import com.ameya.provider.utils.MessageProvider;
+
+public class MessageConsumer {
+
+	public static void main(String[] args) {
+		MessageProvider provider=new MessageProvider();
+		System.out.println(provider.getGreeting());
+	}
+}

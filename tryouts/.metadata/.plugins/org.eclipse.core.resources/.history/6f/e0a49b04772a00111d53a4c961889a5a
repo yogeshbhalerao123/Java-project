@@ -1,0 +1,5 @@
+package com.yogesh.models;
+
+public interface IStack {
+
+}

@@ -1,0 +1,11 @@
+package com.yogesh.models;
+
+public class GroceryOrder extends Order {
+
+	@Override
+	public int calculateDeliveryTime() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

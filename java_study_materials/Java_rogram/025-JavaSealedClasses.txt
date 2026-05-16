@@ -1,0 +1,55 @@
+create a Normal class Account (Empty Class) Account.java
+Create Normal class SavingsAccount extending Account (Empty Class) SavingsAccount.java
+Create Normal class FixedDepositAccount extending Account (Empty Class) FixedDepositAccount.java
+Create Normal class CurrentAccount extending Account (Empty Class) CurrentAccount.java
+
+alter Account as below 
+	First add only sealed keyword observe the error
+	Then add permits permits SavingsAccount,FixedDepositAccount 
+	Save the class
+
+package com.ameya.models;
+
+public sealed class Account permits SavingsAccount,FixedDepositAccount{
+
+}
+
+Observe the errors in all the other classes
+
+Modify other classes as below
+
+package com.ameya.models;
+
+public final class SavingsAccount extends Account{
+
+}
+
+package com.ameya.models;
+
+public final class FixedDepositAccount extends Account {
+
+}
+
+For below class removing coments will give an error
+package com.ameya.models;
+
+public final class CurrentAccount /*extends Account*/ {
+
+}
+
+Try creating below class
+package com.ameya.models;
+
+public class MinorSavingsAccount extends SavingsAccount{
+
+}
+You see an error
+To remove it do as below and error will vanish
+-----------------------Non-seal a class-----------------------
+public non-sealed class SavingsAccount extends Account {
+
+}
+
+-------------------------NOTE-----------------------
+subclasses of sealed class must be either of SEALED, NON-SEALED, FINAL
+They cannot be created without using one of the above keywords

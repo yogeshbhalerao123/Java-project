@@ -1,0 +1,57 @@
+----------------------------------Employee.java--------------------------
+package com.ameya.models;
+
+public record EmployeeRec(int empId,String firstName,String lastName) {
+	public EmployeeRec {
+		if(empId <100) {
+			throw new IllegalArgumentException("employee ID cannot be less than 100");
+		}
+		if(firstName.length()<2) {
+			throw new IllegalArgumentException("firstName must be minimum 2 characters");
+		}
+		if(lastName!=null && lastName.length()<2) {
+			throw new IllegalArgumentException("lastName must be minimum 2 characters");
+		}
+	}
+	public EmployeeRec(int empId,String firstName) {
+		this(empId,firstName,null);
+	}
+	public String getFullName() {
+		return firstName+" "+lastName;
+	}
+
+}
+---------------------------------TestRecords.java----------------------
+package com.ameya.test;
+
+import com.ameya.models.EmployeeRec;
+
+public class TestRecords {
+
+	public static void main(String[] args) {
+		 // Creating object with default constructor
+	    EmployeeRec e1 = new EmployeeRec(1001, "Ameya", "Joshi");
+
+	    // Auto generated getter methods
+	    System.out.println(e1.empId() + " " + e1.firstName()
+	                       + " " + e1.lastName());
+	    //Getter method
+	    System.out.println(e1.getFullName());
+	    
+	    // Auto-generated toString() method
+	    System.out.println(e1.toString());
+	    System.out.println("++++++++++++++++++++++++++++++++++++");
+	    // Creating object with other constructor
+	    EmployeeRec e2=new EmployeeRec(1002,"Avani");
+	    
+	    // Auto generated getter methods
+	    System.out.println(e2.empId() + " " + e2.firstName());
+	    
+	    //Getter method
+	    System.out.println(e2.getFullName());
+	    
+	    // Auto-generated toString() method
+	    System.out.println(e2.toString());
+	}
+
+}
